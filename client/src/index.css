@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+   
+  /* NEW CODE */
+  /* width */
+  ::-webkit-scrollbar {
+    @apply w-0;
+  }
+
+}
