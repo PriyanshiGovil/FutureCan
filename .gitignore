@@ -1,0 +1,7 @@
+echo "server/serviceAccountKey.json" >> .gitignore
+git add .gitignore
+git commit -m "Ignore service account key"
+server/serviceAccountKey.json
+.DS_Store
+server/serviceAccountKey.json
+.DS_Store
